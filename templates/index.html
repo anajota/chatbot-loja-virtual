@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+      name="description"
+      content="Chatbot inteligente para atendimento de uma loja virtual"
+    >
+
+    <title>Loja Aurora | Atendimento</title>
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    >
+
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    >
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    >
+
+    <link
+      rel="stylesheet"
+      href="/static/style.css"
+    >
+  </head>
+
+  <body>
+    <main class="page-shell">
+      <section class="intro">
+        <span class="eyebrow">
+          PROJETO AWS re/START • IA
+        </span>
+
+        <h1>
+          Atendimento simples, rápido e disponível
+          24 horas.
+        </h1>
+
+        <p>
+          Uma demonstração de chatbot inteligente para
+          responder às principais dúvidas de uma loja
+          virtual e direcionar casos complexos para a equipe.
+        </p>
+
+        <ul>
+          <li>
+            Respostas automáticas para dúvidas frequentes
+          </li>
+
+          <li>
+            Classificação por similaridade de texto
+          </li>
+
+          <li>
+            Encaminhamento seguro para atendimento humano
+          </li>
+        </ul>
+      </section>
+
+      <section
+        class="chat-card"
+        aria-label="Chat de atendimento"
+      >
+        <header class="chat-header">
+          <div
+            class="avatar"
+            aria-hidden="true"
+          >
+            A
+          </div>
+
+          <div>
+            <strong>Assistente Aurora</strong>
+
+            <span>
+              <i></i>
+              Online agora
+            </span>
+          </div>
+        </header>
+
+        <div
+          id="messages"
+          class="messages"
+          aria-live="polite"
+        >
+          <div class="message bot">
+            Olá! 👋 Como posso ajudar? Você pode perguntar
+            sobre pedidos, pagamentos, produtos, trocas ou
+            entregas.
+          </div>
+        </div>
+
+        <div
+          class="suggestions"
+          aria-label="Sugestões de perguntas"
+        >
+          <button type="button">
+            Qual é o prazo de entrega?
+          </button>
+
+          <button type="button">
+            Como rastrear meu pedido?
+          </button>
+
+          <button type="button">
+            Quais formas de pagamento?
+          </button>
+        </div>
+
+        <form
+          id="chat-form"
+          class="chat-form"
+        >
+          <label
+            class="sr-only"
+            for="message-input"
+          >
+            Digite sua mensagem
+          </label>
+
+          <input
+            id="message-input"
+            maxlength="500"
+            autocomplete="off"
+            placeholder="Digite sua mensagem..."
+            required
+          >
+
+          <button
+            type="submit"
+            aria-label="Enviar mensagem"
+          >
+            Enviar
+          </button>
+        </form>
+
+        <p class="privacy">
+          Não compartilhe senhas, documentos ou dados bancários.
+        </p>
+      </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+  </body>
+</html>

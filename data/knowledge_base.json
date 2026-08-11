@@ -1,0 +1,82 @@
+[
+  {
+    "category": "produtos",
+    "questions": [
+      "quais produtos estão disponíveis",
+      "como saber se um produto está em estoque",
+      "vocês têm esse produto",
+      "onde vejo os produtos"
+    ],
+    "answer": "Você pode consultar os produtos e a disponibilidade diretamente no catálogo da loja. A informação de estoque aparece na página de cada item."
+  },
+  {
+    "category": "pedidos",
+    "questions": [
+      "como acompanho meu pedido",
+      "qual é o status do meu pedido",
+      "onde está meu pedido",
+      "rastrear pedido"
+    ],
+    "answer": "Para acompanhar o pedido, acesse ‘Meus pedidos’ e selecione ‘Ver detalhes’. Por segurança, não envie senha, dados bancários ou documentos pelo chat."
+  },
+  {
+    "category": "pagamentos",
+    "questions": [
+      "quais formas de pagamento vocês aceitam",
+      "posso pagar com pix",
+      "aceita cartão de crédito",
+      "como posso pagar"
+    ],
+    "answer": "Aceitamos Pix, cartão de crédito e boleto. A disponibilidade de parcelamento é exibida antes da finalização da compra."
+  },
+  {
+    "category": "pagamentos",
+    "questions": [
+      "meu pagamento foi recusado",
+      "não consigo pagar",
+      "erro no pagamento",
+      "pagamento não aprovado"
+    ],
+    "answer": "Confira os dados informados e o limite disponível. Se o problema continuar, tente outra forma de pagamento ou fale com a instituição emissora do cartão."
+  },
+  {
+    "category": "entregas",
+    "questions": [
+      "qual o prazo de entrega",
+      "quando minha compra vai chegar",
+      "quanto tempo demora para entregar",
+      "prazo do frete"
+    ],
+    "answer": "O prazo varia conforme o CEP e é calculado no carrinho antes da compra. Após o envio, você também recebe o código de rastreamento."
+  },
+  {
+    "category": "entregas",
+    "questions": [
+      "vocês entregam em todo brasil",
+      "onde vocês entregam",
+      "entrega para minha cidade",
+      "regiões de entrega"
+    ],
+    "answer": "Realizamos entregas em todo o Brasil. Informe o CEP no carrinho para consultar prazo e valor do frete."
+  },
+  {
+    "category": "trocas",
+    "questions": [
+      "como faço uma troca",
+      "quero devolver um produto",
+      "produto veio com defeito",
+      "política de devolução"
+    ],
+    "answer": "Você pode solicitar troca ou devolução pela área ‘Meus pedidos’. Selecione a compra e clique em ‘Solicitar troca’. A equipe enviará as orientações."
+  },
+  {
+    "category": "horario",
+    "questions": [
+      "qual o horário de atendimento",
+      "quando tem atendente disponível",
+      "horário do suporte",
+      "vocês atendem no fim de semana"
+    ],
+    "answer": "O chatbot funciona 24 horas. O atendimento humano está disponível de segunda a sexta, das 9h às 18h."
+  }
+]
